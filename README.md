@@ -2,6 +2,8 @@
 
 A Node.js CLI that adds a GPS dashboard to a GoPro MP4. It uses the original video's telemetry to show speed, elevation, a route, and recording time. The CLI can generate background music offline and optionally fetch tiles for a terrain map.
 
+[Current requirements](docs/requirements.md) · [Initial requirements](docs/requirements-initial.md)
+
 ## Video example
 
 [![Video example thumbnail](https://i.ytimg.com/vi/WgX1DCqY0fk/maxresdefault.jpg)](https://youtu.be/WgX1DCqY0fk)
